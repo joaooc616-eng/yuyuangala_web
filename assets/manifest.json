@@ -1,0 +1,571 @@
+{
+  "version": 1,
+  "buildId": "2026-12-06T13:31:01.299Z-63ed83",
+  "engineVersion": "1.0.0",
+  "title": "敔园gala",
+  "gameId": "05492b1d-6a32-40dc-821e-1555d378fe74",
+  "entryChapter": "开始",
+  "chapters": [
+    {
+      "id": "开始",
+      "sourceId": "371f9f71-5bf6-40bc-a2ab-0c8380f4c2aa",
+      "name": "开始",
+      "file": "chapters/78db6d215e0e.json",
+      "size": 4818,
+      "hash": "78db6d215e0e62e915295d36c17ee26b"
+    },
+    {
+      "id": "秋天的约定",
+      "sourceId": "ch-e5a782d5-6e6a-48db-b81d-452deb63c4bf",
+      "name": "秋天的约定",
+      "file": "chapters/e007d5455302.json",
+      "size": 20559,
+      "hash": "e007d54553024003a5e81894a99d6e63"
+    },
+    {
+      "id": "灯火与草稿纸",
+      "sourceId": "ch-31430407-9ec3-4ff5-8b53-0bbe6e027ca5",
+      "name": "灯火与草稿纸",
+      "file": "chapters/9f0796e7d60a.json",
+      "size": 14302,
+      "hash": "9f0796e7d60a935f52f3b37a645f197f"
+    },
+    {
+      "id": "盛夏的回响",
+      "sourceId": "ch-e08991af-93c1-4c14-822a-8b9777aa99a8",
+      "name": "盛夏的回响",
+      "file": "chapters/ee9384ee605a.json",
+      "size": 8182,
+      "hash": "ee9384ee605a7f00e1a72c49a14f00a8"
+    },
+    {
+      "id": "游戏结束",
+      "sourceId": "88aaaa0b-b924-415d-8a6b-98f7ffd06358",
+      "name": "游戏结束",
+      "file": "chapters/24192661a859.json",
+      "size": 287,
+      "hash": "24192661a8590b79b34cd6192907407c"
+    }
+  ],
+  "meta": {
+    "file": "meta.json",
+    "size": 348674,
+    "hash": "2377beb64f42b086f1991536fc964407"
+  },
+  "assets": {
+    "924a18868599747bfbeb28e3e8d3874c": {
+      "type": "image",
+      "originalName": "sakula (2).png",
+      "file": "images/924a18868599747bfbeb28e3e8d3874c.png",
+      "size": 9293,
+      "mime": "image/png"
+    },
+    "3bb31211331d632b8b43b06cda1393a0": {
+      "type": "audio",
+      "originalName": "11.mp3",
+      "file": "audio/3bb31211331d632b8b43b06cda1393a0.mp3",
+      "size": 6246465,
+      "mime": "audio/mpeg"
+    },
+    "205c79eb03f2c76609f1b71781398a5c": {
+      "type": "audio",
+      "originalName": "08.wav",
+      "file": "audio/205c79eb03f2c76609f1b71781398a5c.wav",
+      "size": 26880338,
+      "mime": "audio/wav"
+    },
+    "e50a3d77eb03325e1ddb59ed2798f1ba": {
+      "type": "data",
+      "originalName": "夕阳心动视频 - Google Gemini_2.mp4",
+      "file": "data/e50a3d77eb03325e1ddb59ed2798f1ba.mp4",
+      "size": 5722784,
+      "mime": "video/mp4"
+    },
+    "4a70f3c10865f7db62cecaeaf7c295c5": {
+      "type": "data",
+      "originalName": "制作GalCG - Google Gemini.mp4",
+      "file": "data/4a70f3c10865f7db62cecaeaf7c295c5.mp4",
+      "size": 4598697,
+      "mime": "video/mp4"
+    },
+    "15aacfe75f423679520d246fb5e6d4f9": {
+      "type": "audio",
+      "originalName": "First_Steps_in_the_Sun-2.mp3",
+      "file": "audio/15aacfe75f423679520d246fb5e6d4f9.mp3",
+      "size": 4221469,
+      "mime": "audio/mpeg"
+    },
+    "3745e0b66b8a2ebe150949bf1a616788": {
+      "type": "data",
+      "originalName": "制作GalCG - Google Gemini_2.mp4",
+      "file": "data/3745e0b66b8a2ebe150949bf1a616788.mp4",
+      "size": 6090933,
+      "mime": "video/mp4"
+    },
+    "6660a843819123cc73c89553809e3bb9": {
+      "type": "image",
+      "originalName": "222df7c1-c67b-436c-b36d-5d6c344bb904.webp",
+      "file": "images/6660a843819123cc73c89553809e3bb9.webp",
+      "size": 184000,
+      "mime": "image/webp"
+    },
+    "3b0e6e2e6b76703e449bd3854b02751c": {
+      "type": "image",
+      "originalName": "操场.png",
+      "file": "images/3b0e6e2e6b76703e449bd3854b02751c.png",
+      "size": 147698,
+      "mime": "image/png"
+    },
+    "ef913f266a8d461130848e0661818a53": {
+      "type": "image",
+      "originalName": "教室走廊.png",
+      "file": "images/ef913f266a8d461130848e0661818a53.png",
+      "size": 165056,
+      "mime": "image/png"
+    },
+    "f6d0bc7bbf609bdfa5dc0f37efdce6bf": {
+      "type": "image",
+      "originalName": "04ca9ed0-2e01-46c3-b04b-a42224201c18.webp",
+      "file": "images/f6d0bc7bbf609bdfa5dc0f37efdce6bf.webp",
+      "size": 246060,
+      "mime": "image/webp"
+    },
+    "222d2ae9c183147ed395671d4190f77b": {
+      "type": "image",
+      "originalName": "微笑_去背景.png",
+      "file": "images/222d2ae9c183147ed395671d4190f77b.png",
+      "size": 352313,
+      "mime": "image/png"
+    },
+    "6fe04ceeb67d16a69181d0b9b980b245": {
+      "type": "image",
+      "originalName": "3ef810bc3de5e32914b76827.webp",
+      "file": "images/6fe04ceeb67d16a69181d0b9b980b245.webp",
+      "size": 64884,
+      "mime": "image/webp"
+    },
+    "9f6c3a707d22c89c5db3120c453867e9": {
+      "type": "image",
+      "originalName": "立绘_2_生气.png",
+      "file": "images/9f6c3a707d22c89c5db3120c453867e9.png",
+      "size": 769452,
+      "mime": "image/png"
+    },
+    "95971d4409b84cb4b00c44f3d911cd61": {
+      "type": "image",
+      "originalName": "79d5903a4c1f0bfa25610403.webp",
+      "file": "images/95971d4409b84cb4b00c44f3d911cd61.webp",
+      "size": 72222,
+      "mime": "image/webp"
+    },
+    "086cc6803ea2d08c19320937c6f848a4": {
+      "type": "image",
+      "originalName": "立绘_3_思考.png",
+      "file": "images/086cc6803ea2d08c19320937c6f848a4.png",
+      "size": 708534,
+      "mime": "image/png"
+    },
+    "2f1111ff533e42631c10161693274dc2": {
+      "type": "image",
+      "originalName": "7f4c8466eec7dae9b6857c7b.webp",
+      "file": "images/2f1111ff533e42631c10161693274dc2.webp",
+      "size": 69590,
+      "mime": "image/webp"
+    },
+    "75ed25278efb90f59dff2c20dfe7e9c6": {
+      "type": "image",
+      "originalName": "立绘_4_害羞.png",
+      "file": "images/75ed25278efb90f59dff2c20dfe7e9c6.png",
+      "size": 714779,
+      "mime": "image/png"
+    },
+    "950c7a0108d580685485bcfeb39510d2": {
+      "type": "image",
+      "originalName": "5475682a33e463b23a9dd9c8.webp",
+      "file": "images/950c7a0108d580685485bcfeb39510d2.webp",
+      "size": 69992,
+      "mime": "image/webp"
+    },
+    "173729719d7eced5a51796e392ab89f0": {
+      "type": "image",
+      "originalName": "立绘_5_开心.png",
+      "file": "images/173729719d7eced5a51796e392ab89f0.png",
+      "size": 722124,
+      "mime": "image/png"
+    },
+    "721246ed5c6e0ac09171dcd56abe691a": {
+      "type": "image",
+      "originalName": "27519bdc368653b3ab13b839.webp",
+      "file": "images/721246ed5c6e0ac09171dcd56abe691a.webp",
+      "size": 69954,
+      "mime": "image/webp"
+    },
+    "f4444fdc3acce57bd15cbbab095bc028": {
+      "type": "image",
+      "originalName": "男立绘_1_微笑_495x1513.png",
+      "file": "images/f4444fdc3acce57bd15cbbab095bc028.png",
+      "size": 589266,
+      "mime": "image/png"
+    },
+    "a4a115d1b60a7db4c58c2a1e95d0eadf": {
+      "type": "image",
+      "originalName": "男立绘_2_自信_495x1513.png",
+      "file": "images/a4a115d1b60a7db4c58c2a1e95d0eadf.png",
+      "size": 611314,
+      "mime": "image/png"
+    },
+    "d93361d44e4fb9a4bbe680afdf5d3e9b": {
+      "type": "image",
+      "originalName": "男立绘_3_严肃_495x1513.png",
+      "file": "images/d93361d44e4fb9a4bbe680afdf5d3e9b.png",
+      "size": 582463,
+      "mime": "image/png"
+    },
+    "ef3ed2a85ebb91e1919a86349afd85a0": {
+      "type": "image",
+      "originalName": "男立绘_4_害羞_495x1513.png",
+      "file": "images/ef3ed2a85ebb91e1919a86349afd85a0.png",
+      "size": 572892,
+      "mime": "image/png"
+    },
+    "b20fb0bee205bc8a2eb33adc931f3eac": {
+      "type": "image",
+      "originalName": "男立绘_5_开心_495x1513.png",
+      "file": "images/b20fb0bee205bc8a2eb33adc931f3eac.png",
+      "size": 554725,
+      "mime": "image/png"
+    },
+    "863ef75285de1e8cd956f5ac289e0110": {
+      "type": "image",
+      "originalName": "影缝礼服平静A.png",
+      "file": "images/863ef75285de1e8cd956f5ac289e0110.png",
+      "size": 3610239,
+      "mime": "image/png"
+    },
+    "ce39f2a5b4f55455158fdc65e5cb161a": {
+      "type": "image",
+      "originalName": "影缝礼服生气A.png",
+      "file": "images/ce39f2a5b4f55455158fdc65e5cb161a.png",
+      "size": 3620091,
+      "mime": "image/png"
+    },
+    "4c80c1a03cbdc1fe1e9db74f9fbf17d5": {
+      "type": "image",
+      "originalName": "影缝礼服严肃A.png",
+      "file": "images/4c80c1a03cbdc1fe1e9db74f9fbf17d5.png",
+      "size": 3607112,
+      "mime": "image/png"
+    },
+    "b8b0cbfc587684e1e22fe5a27b8ca34f": {
+      "type": "image",
+      "originalName": "真琴裤袜外套眼镜闭眼A.png",
+      "file": "images/b8b0cbfc587684e1e22fe5a27b8ca34f.png",
+      "size": 2876889,
+      "mime": "image/png"
+    },
+    "60bc75bda0ec9e6d4bab52c8b4527b4e": {
+      "type": "image",
+      "originalName": "真琴裤袜外套眼镜害羞A.png",
+      "file": "images/60bc75bda0ec9e6d4bab52c8b4527b4e.png",
+      "size": 2892459,
+      "mime": "image/png"
+    },
+    "60c11d0d4d2044d01433743d38a19f79": {
+      "type": "image",
+      "originalName": "真琴裤袜外套眼镜惊讶A.png",
+      "file": "images/60c11d0d4d2044d01433743d38a19f79.png",
+      "size": 2883023,
+      "mime": "image/png"
+    },
+    "efee4108f258c45447d25b81d59054ae": {
+      "type": "image",
+      "originalName": "真琴裤袜外套眼镜平静A.png",
+      "file": "images/efee4108f258c45447d25b81d59054ae.png",
+      "size": 2851271,
+      "mime": "image/png"
+    },
+    "cd04e20bad4fd753e4772c6607d4b141": {
+      "type": "image",
+      "originalName": "真琴裤袜外套眼镜微笑A.png",
+      "file": "images/cd04e20bad4fd753e4772c6607d4b141.png",
+      "size": 2873675,
+      "mime": "image/png"
+    },
+    "3b18ecd0a750ece873f8b77546bf3d0e": {
+      "type": "image",
+      "originalName": "影缝礼服闭眼A.png",
+      "file": "images/3b18ecd0a750ece873f8b77546bf3d0e.png",
+      "size": 3591758,
+      "mime": "image/png"
+    },
+    "3db57b52bd0e787b6fa9baa95aa273f4": {
+      "type": "image",
+      "originalName": "影缝礼服呆滞A.png",
+      "file": "images/3db57b52bd0e787b6fa9baa95aa273f4.png",
+      "size": 3581494,
+      "mime": "image/png"
+    },
+    "12ec4bdcd86742572fb88605f7f40e16": {
+      "type": "image",
+      "originalName": "真琴裤袜外套眼镜呆滞A.png",
+      "file": "images/12ec4bdcd86742572fb88605f7f40e16.png",
+      "size": 2875947,
+      "mime": "image/png"
+    },
+    "e4fbba57c192831252e165b47322dd3d": {
+      "type": "audio",
+      "originalName": "001.wav",
+      "file": "audio/e4fbba57c192831252e165b47322dd3d.wav",
+      "size": 926218,
+      "mime": "audio/wav"
+    },
+    "1b8b804a51035acf2181b672c313ebd8": {
+      "type": "audio",
+      "originalName": "002.wav",
+      "file": "audio/1b8b804a51035acf2181b672c313ebd8.wav",
+      "size": 498356,
+      "mime": "audio/wav"
+    },
+    "b7f2880bede1a6fa2f05f5a6150906d7": {
+      "type": "audio",
+      "originalName": "003.wav",
+      "file": "audio/b7f2880bede1a6fa2f05f5a6150906d7.wav",
+      "size": 483102,
+      "mime": "audio/wav"
+    },
+    "fa10152547e5490cd4e03ae014166873": {
+      "type": "audio",
+      "originalName": "004.wav",
+      "file": "audio/fa10152547e5490cd4e03ae014166873.wav",
+      "size": 554290,
+      "mime": "audio/wav"
+    },
+    "cbf1fed87496ee6a4a910aab9d3e7c8e": {
+      "type": "audio",
+      "originalName": "005.wav",
+      "file": "audio/cbf1fed87496ee6a4a910aab9d3e7c8e.wav",
+      "size": 559374,
+      "mime": "audio/wav"
+    },
+    "7f80805a88ac01217e24b31400ebdc0d": {
+      "type": "audio",
+      "originalName": "006.wav",
+      "file": "audio/7f80805a88ac01217e24b31400ebdc0d.wav",
+      "size": 798360,
+      "mime": "audio/wav"
+    },
+    "b35f5fe5060a1290df4671a8d71d0ce2": {
+      "type": "audio",
+      "originalName": "007.wav",
+      "file": "audio/b35f5fe5060a1290df4671a8d71d0ce2.wav",
+      "size": 630562,
+      "mime": "audio/wav"
+    },
+    "56ab2ccaa4acdf78365b153e1861fc1e": {
+      "type": "audio",
+      "originalName": "008.wav",
+      "file": "audio/56ab2ccaa4acdf78365b153e1861fc1e.wav",
+      "size": 783106,
+      "mime": "audio/wav"
+    },
+    "88c8af04fd2cc1ce0a1416c43c968afe": {
+      "type": "audio",
+      "originalName": "009.wav",
+      "file": "audio/88c8af04fd2cc1ce0a1416c43c968afe.wav",
+      "size": 488186,
+      "mime": "audio/wav"
+    }
+  },
+  "systemBindings": {
+    "internal.system.title": "ui:@avg.internal.default-shell/title-screen",
+    "internal.system.save": "ui:@avg.internal.default-shell/save-screen",
+    "internal.system.load": "ui:@avg.internal.default-shell/save-screen",
+    "internal.system.settings": "ui:@avg.internal.default-shell/settings-screen",
+    "internal.system.history": "ui:@avg.internal.default-shell/history-screen",
+    "internal.system.gallery": "ui:@avg.internal.default-shell/gallery-screen",
+    "internal.system.input": "ui:@avg.internal.default-shell/input-dialog",
+    "internal.system.message": "ui:@avg.internal.default-shell/message-box"
+  },
+  "actionBindings": {
+    "internal.input.advance": [
+      "mousedown",
+      " ",
+      "Enter",
+      "wheeldown"
+    ],
+    "internal.input.skip": [
+      "Control"
+    ],
+    "internal.input.auto-toggle": [
+      "a"
+    ],
+    "internal.input.hide-dialogue": [
+      "contextmenu",
+      "Delete"
+    ],
+    "internal.input.replay-voice": [
+      "r"
+    ],
+    "avg.internal.default-shell.quick-save": [
+      "F5"
+    ],
+    "avg.internal.default-shell.quick-load": [
+      "F9"
+    ],
+    "avg.internal.default-shell.open-history": [
+      "middleclick"
+    ]
+  },
+  "pathToHash": {
+    "particles/sakula (2).png": "images/924a18868599747bfbeb28e3e8d3874c.png",
+    "924a18868599747bfbeb28e3e8d3874c": "images/924a18868599747bfbeb28e3e8d3874c.png",
+    "bgm/11.mp3": "audio/3bb31211331d632b8b43b06cda1393a0.mp3",
+    "3bb31211331d632b8b43b06cda1393a0": "audio/3bb31211331d632b8b43b06cda1393a0.mp3",
+    "bgm/08.wav": "audio/205c79eb03f2c76609f1b71781398a5c.wav",
+    "205c79eb03f2c76609f1b71781398a5c": "audio/205c79eb03f2c76609f1b71781398a5c.wav",
+    "video/夕阳心动视频 - google gemini_2.mp4": "data/e50a3d77eb03325e1ddb59ed2798f1ba.mp4",
+    "e50a3d77eb03325e1ddb59ed2798f1ba": "data/e50a3d77eb03325e1ddb59ed2798f1ba.mp4",
+    "video/制作galcg - google gemini.mp4": "data/4a70f3c10865f7db62cecaeaf7c295c5.mp4",
+    "4a70f3c10865f7db62cecaeaf7c295c5": "data/4a70f3c10865f7db62cecaeaf7c295c5.mp4",
+    "bgm/first_steps_in_the_sun-2.mp3": "audio/15aacfe75f423679520d246fb5e6d4f9.mp3",
+    "bgm/first_steps_in_the_sun.mp3": "audio/15aacfe75f423679520d246fb5e6d4f9.mp3",
+    "15aacfe75f423679520d246fb5e6d4f9": "audio/15aacfe75f423679520d246fb5e6d4f9.mp3",
+    "video/制作galcg - google gemini_2.mp4": "data/3745e0b66b8a2ebe150949bf1a616788.mp4",
+    "3745e0b66b8a2ebe150949bf1a616788": "data/3745e0b66b8a2ebe150949bf1a616788.mp4",
+    "backgrounds/222df7c1-c67b-436c-b36d-5d6c344bb904.webp": "images/6660a843819123cc73c89553809e3bb9.webp",
+    "6660a843819123cc73c89553809e3bb9": "images/6660a843819123cc73c89553809e3bb9.webp",
+    "backgrounds/操场.png": "images/3b0e6e2e6b76703e449bd3854b02751c.png",
+    "3b0e6e2e6b76703e449bd3854b02751c": "images/3b0e6e2e6b76703e449bd3854b02751c.png",
+    "backgrounds/教室走廊.png": "images/ef913f266a8d461130848e0661818a53.png",
+    "ef913f266a8d461130848e0661818a53": "images/ef913f266a8d461130848e0661818a53.png",
+    "backgrounds/04ca9ed0-2e01-46c3-b04b-a42224201c18.webp": "images/f6d0bc7bbf609bdfa5dc0f37efdce6bf.webp",
+    "f6d0bc7bbf609bdfa5dc0f37efdce6bf": "images/f6d0bc7bbf609bdfa5dc0f37efdce6bf.webp",
+    "characters/微笑_去背景.png": "images/222d2ae9c183147ed395671d4190f77b.png",
+    "222d2ae9c183147ed395671d4190f77b": "images/222d2ae9c183147ed395671d4190f77b.png",
+    "characters/.generated/dialogue-portraits/3ef810bc3de5e32914b76827.webp": "images/6fe04ceeb67d16a69181d0b9b980b245.webp",
+    "6fe04ceeb67d16a69181d0b9b980b245": "images/6fe04ceeb67d16a69181d0b9b980b245.webp",
+    "characters/立绘_2_生气.png": "images/9f6c3a707d22c89c5db3120c453867e9.png",
+    "9f6c3a707d22c89c5db3120c453867e9": "images/9f6c3a707d22c89c5db3120c453867e9.png",
+    "characters/.generated/dialogue-portraits/79d5903a4c1f0bfa25610403.webp": "images/95971d4409b84cb4b00c44f3d911cd61.webp",
+    "95971d4409b84cb4b00c44f3d911cd61": "images/95971d4409b84cb4b00c44f3d911cd61.webp",
+    "characters/立绘_3_思考.png": "images/086cc6803ea2d08c19320937c6f848a4.png",
+    "086cc6803ea2d08c19320937c6f848a4": "images/086cc6803ea2d08c19320937c6f848a4.png",
+    "characters/.generated/dialogue-portraits/7f4c8466eec7dae9b6857c7b.webp": "images/2f1111ff533e42631c10161693274dc2.webp",
+    "2f1111ff533e42631c10161693274dc2": "images/2f1111ff533e42631c10161693274dc2.webp",
+    "characters/立绘_4_害羞.png": "images/75ed25278efb90f59dff2c20dfe7e9c6.png",
+    "75ed25278efb90f59dff2c20dfe7e9c6": "images/75ed25278efb90f59dff2c20dfe7e9c6.png",
+    "characters/.generated/dialogue-portraits/5475682a33e463b23a9dd9c8.webp": "images/950c7a0108d580685485bcfeb39510d2.webp",
+    "950c7a0108d580685485bcfeb39510d2": "images/950c7a0108d580685485bcfeb39510d2.webp",
+    "characters/立绘_5_开心.png": "images/173729719d7eced5a51796e392ab89f0.png",
+    "173729719d7eced5a51796e392ab89f0": "images/173729719d7eced5a51796e392ab89f0.png",
+    "characters/.generated/dialogue-portraits/27519bdc368653b3ab13b839.webp": "images/721246ed5c6e0ac09171dcd56abe691a.webp",
+    "721246ed5c6e0ac09171dcd56abe691a": "images/721246ed5c6e0ac09171dcd56abe691a.webp",
+    "characters/男立绘_1_微笑_495x1513.png": "images/f4444fdc3acce57bd15cbbab095bc028.png",
+    "f4444fdc3acce57bd15cbbab095bc028": "images/f4444fdc3acce57bd15cbbab095bc028.png",
+    "characters/男立绘_2_自信_495x1513.png": "images/a4a115d1b60a7db4c58c2a1e95d0eadf.png",
+    "a4a115d1b60a7db4c58c2a1e95d0eadf": "images/a4a115d1b60a7db4c58c2a1e95d0eadf.png",
+    "characters/男立绘_3_严肃_495x1513.png": "images/d93361d44e4fb9a4bbe680afdf5d3e9b.png",
+    "d93361d44e4fb9a4bbe680afdf5d3e9b": "images/d93361d44e4fb9a4bbe680afdf5d3e9b.png",
+    "characters/男立绘_4_害羞_495x1513.png": "images/ef3ed2a85ebb91e1919a86349afd85a0.png",
+    "ef3ed2a85ebb91e1919a86349afd85a0": "images/ef3ed2a85ebb91e1919a86349afd85a0.png",
+    "characters/男立绘_5_开心_495x1513.png": "images/b20fb0bee205bc8a2eb33adc931f3eac.png",
+    "b20fb0bee205bc8a2eb33adc931f3eac": "images/b20fb0bee205bc8a2eb33adc931f3eac.png",
+    "characters/影缝礼服平静a.png": "images/863ef75285de1e8cd956f5ac289e0110.png",
+    "863ef75285de1e8cd956f5ac289e0110": "images/863ef75285de1e8cd956f5ac289e0110.png",
+    "characters/影缝礼服生气a.png": "images/ce39f2a5b4f55455158fdc65e5cb161a.png",
+    "ce39f2a5b4f55455158fdc65e5cb161a": "images/ce39f2a5b4f55455158fdc65e5cb161a.png",
+    "characters/影缝礼服严肃a.png": "images/4c80c1a03cbdc1fe1e9db74f9fbf17d5.png",
+    "4c80c1a03cbdc1fe1e9db74f9fbf17d5": "images/4c80c1a03cbdc1fe1e9db74f9fbf17d5.png",
+    "characters/真琴裤袜外套眼镜闭眼a.png": "images/b8b0cbfc587684e1e22fe5a27b8ca34f.png",
+    "b8b0cbfc587684e1e22fe5a27b8ca34f": "images/b8b0cbfc587684e1e22fe5a27b8ca34f.png",
+    "characters/真琴裤袜外套眼镜害羞a.png": "images/60bc75bda0ec9e6d4bab52c8b4527b4e.png",
+    "60bc75bda0ec9e6d4bab52c8b4527b4e": "images/60bc75bda0ec9e6d4bab52c8b4527b4e.png",
+    "characters/真琴裤袜外套眼镜惊讶a.png": "images/60c11d0d4d2044d01433743d38a19f79.png",
+    "60c11d0d4d2044d01433743d38a19f79": "images/60c11d0d4d2044d01433743d38a19f79.png",
+    "characters/真琴裤袜外套眼镜平静a.png": "images/efee4108f258c45447d25b81d59054ae.png",
+    "efee4108f258c45447d25b81d59054ae": "images/efee4108f258c45447d25b81d59054ae.png",
+    "characters/真琴裤袜外套眼镜微笑a.png": "images/cd04e20bad4fd753e4772c6607d4b141.png",
+    "cd04e20bad4fd753e4772c6607d4b141": "images/cd04e20bad4fd753e4772c6607d4b141.png",
+    "characters/kagenui/影缝礼服闭眼a.png": "images/3b18ecd0a750ece873f8b77546bf3d0e.png",
+    "3b18ecd0a750ece873f8b77546bf3d0e": "images/3b18ecd0a750ece873f8b77546bf3d0e.png",
+    "characters/kagenui/影缝礼服呆滞a.png": "images/3db57b52bd0e787b6fa9baa95aa273f4.png",
+    "3db57b52bd0e787b6fa9baa95aa273f4": "images/3db57b52bd0e787b6fa9baa95aa273f4.png",
+    "characters/makoto/真琴裤袜外套眼镜呆滞a.png": "images/12ec4bdcd86742572fb88605f7f40e16.png",
+    "12ec4bdcd86742572fb88605f7f40e16": "images/12ec4bdcd86742572fb88605f7f40e16.png",
+    "voice/001.wav": "audio/e4fbba57c192831252e165b47322dd3d.wav",
+    "e4fbba57c192831252e165b47322dd3d": "audio/e4fbba57c192831252e165b47322dd3d.wav",
+    "voice/002.wav": "audio/1b8b804a51035acf2181b672c313ebd8.wav",
+    "1b8b804a51035acf2181b672c313ebd8": "audio/1b8b804a51035acf2181b672c313ebd8.wav",
+    "voice/003.wav": "audio/b7f2880bede1a6fa2f05f5a6150906d7.wav",
+    "b7f2880bede1a6fa2f05f5a6150906d7": "audio/b7f2880bede1a6fa2f05f5a6150906d7.wav",
+    "voice/004.wav": "audio/fa10152547e5490cd4e03ae014166873.wav",
+    "fa10152547e5490cd4e03ae014166873": "audio/fa10152547e5490cd4e03ae014166873.wav",
+    "voice/005.wav": "audio/cbf1fed87496ee6a4a910aab9d3e7c8e.wav",
+    "cbf1fed87496ee6a4a910aab9d3e7c8e": "audio/cbf1fed87496ee6a4a910aab9d3e7c8e.wav",
+    "voice/006.wav": "audio/7f80805a88ac01217e24b31400ebdc0d.wav",
+    "7f80805a88ac01217e24b31400ebdc0d": "audio/7f80805a88ac01217e24b31400ebdc0d.wav",
+    "voice/007.wav": "audio/b35f5fe5060a1290df4671a8d71d0ce2.wav",
+    "b35f5fe5060a1290df4671a8d71d0ce2": "audio/b35f5fe5060a1290df4671a8d71d0ce2.wav",
+    "voice/008.wav": "audio/56ab2ccaa4acdf78365b153e1861fc1e.wav",
+    "56ab2ccaa4acdf78365b153e1861fc1e": "audio/56ab2ccaa4acdf78365b153e1861fc1e.wav",
+    "voice/009.wav": "audio/88c8af04fd2cc1ce0a1416c43c968afe.wav",
+    "88c8af04fd2cc1ce0a1416c43c968afe": "audio/88c8af04fd2cc1ce0a1416c43c968afe.wav",
+    "sakula (2).png": "images/924a18868599747bfbeb28e3e8d3874c.png",
+    "11.mp3": "audio/3bb31211331d632b8b43b06cda1393a0.mp3",
+    "08.wav": "audio/205c79eb03f2c76609f1b71781398a5c.wav",
+    "夕阳心动视频 - google gemini_2.mp4": "data/e50a3d77eb03325e1ddb59ed2798f1ba.mp4",
+    "制作galcg - google gemini.mp4": "data/4a70f3c10865f7db62cecaeaf7c295c5.mp4",
+    "first_steps_in_the_sun-2.mp3": "audio/15aacfe75f423679520d246fb5e6d4f9.mp3",
+    "first_steps_in_the_sun.mp3": "audio/15aacfe75f423679520d246fb5e6d4f9.mp3",
+    "制作galcg - google gemini_2.mp4": "data/3745e0b66b8a2ebe150949bf1a616788.mp4",
+    "222df7c1-c67b-436c-b36d-5d6c344bb904.webp": "images/6660a843819123cc73c89553809e3bb9.webp",
+    "操场.png": "images/3b0e6e2e6b76703e449bd3854b02751c.png",
+    "教室走廊.png": "images/ef913f266a8d461130848e0661818a53.png",
+    "04ca9ed0-2e01-46c3-b04b-a42224201c18.webp": "images/f6d0bc7bbf609bdfa5dc0f37efdce6bf.webp",
+    "微笑_去背景.png": "images/222d2ae9c183147ed395671d4190f77b.png",
+    "3ef810bc3de5e32914b76827.webp": "images/6fe04ceeb67d16a69181d0b9b980b245.webp",
+    "立绘_2_生气.png": "images/9f6c3a707d22c89c5db3120c453867e9.png",
+    "79d5903a4c1f0bfa25610403.webp": "images/95971d4409b84cb4b00c44f3d911cd61.webp",
+    "立绘_3_思考.png": "images/086cc6803ea2d08c19320937c6f848a4.png",
+    "7f4c8466eec7dae9b6857c7b.webp": "images/2f1111ff533e42631c10161693274dc2.webp",
+    "立绘_4_害羞.png": "images/75ed25278efb90f59dff2c20dfe7e9c6.png",
+    "5475682a33e463b23a9dd9c8.webp": "images/950c7a0108d580685485bcfeb39510d2.webp",
+    "立绘_5_开心.png": "images/173729719d7eced5a51796e392ab89f0.png",
+    "27519bdc368653b3ab13b839.webp": "images/721246ed5c6e0ac09171dcd56abe691a.webp",
+    "男立绘_1_微笑_495x1513.png": "images/f4444fdc3acce57bd15cbbab095bc028.png",
+    "男立绘_2_自信_495x1513.png": "images/a4a115d1b60a7db4c58c2a1e95d0eadf.png",
+    "男立绘_3_严肃_495x1513.png": "images/d93361d44e4fb9a4bbe680afdf5d3e9b.png",
+    "男立绘_4_害羞_495x1513.png": "images/ef3ed2a85ebb91e1919a86349afd85a0.png",
+    "男立绘_5_开心_495x1513.png": "images/b20fb0bee205bc8a2eb33adc931f3eac.png",
+    "影缝礼服平静a.png": "images/863ef75285de1e8cd956f5ac289e0110.png",
+    "影缝礼服生气a.png": "images/ce39f2a5b4f55455158fdc65e5cb161a.png",
+    "影缝礼服严肃a.png": "images/4c80c1a03cbdc1fe1e9db74f9fbf17d5.png",
+    "真琴裤袜外套眼镜闭眼a.png": "images/b8b0cbfc587684e1e22fe5a27b8ca34f.png",
+    "真琴裤袜外套眼镜害羞a.png": "images/60bc75bda0ec9e6d4bab52c8b4527b4e.png",
+    "真琴裤袜外套眼镜惊讶a.png": "images/60c11d0d4d2044d01433743d38a19f79.png",
+    "真琴裤袜外套眼镜平静a.png": "images/efee4108f258c45447d25b81d59054ae.png",
+    "真琴裤袜外套眼镜微笑a.png": "images/cd04e20bad4fd753e4772c6607d4b141.png",
+    "影缝礼服闭眼a.png": "images/3b18ecd0a750ece873f8b77546bf3d0e.png",
+    "影缝礼服呆滞a.png": "images/3db57b52bd0e787b6fa9baa95aa273f4.png",
+    "真琴裤袜外套眼镜呆滞a.png": "images/12ec4bdcd86742572fb88605f7f40e16.png",
+    "001.wav": "audio/e4fbba57c192831252e165b47322dd3d.wav",
+    "002.wav": "audio/1b8b804a51035acf2181b672c313ebd8.wav",
+    "003.wav": "audio/b7f2880bede1a6fa2f05f5a6150906d7.wav",
+    "004.wav": "audio/fa10152547e5490cd4e03ae014166873.wav",
+    "005.wav": "audio/cbf1fed87496ee6a4a910aab9d3e7c8e.wav",
+    "006.wav": "audio/7f80805a88ac01217e24b31400ebdc0d.wav",
+    "007.wav": "audio/b35f5fe5060a1290df4671a8d71d0ce2.wav",
+    "008.wav": "audio/56ab2ccaa4acdf78365b153e1861fc1e.wav",
+    "009.wav": "audio/88c8af04fd2cc1ce0a1416c43c968afe.wav"
+  },
+  "galleryThumbnails": {
+    "version": 1,
+    "maxEdge": 512,
+    "variants": {
+      "images/3b0e6e2e6b76703e449bd3854b02751c.png": "gallery-thumbnails/3b0e6e2e6b76703e449bd3854b02751c.webp",
+      "images/6660a843819123cc73c89553809e3bb9.webp": "gallery-thumbnails/6660a843819123cc73c89553809e3bb9.webp",
+      "images/f6d0bc7bbf609bdfa5dc0f37efdce6bf.webp": "gallery-thumbnails/f6d0bc7bbf609bdfa5dc0f37efdce6bf.webp",
+      "images/ef913f266a8d461130848e0661818a53.png": "gallery-thumbnails/ef913f266a8d461130848e0661818a53.webp"
+    }
+  }
+}

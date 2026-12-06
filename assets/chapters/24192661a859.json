@@ -1,0 +1,1 @@
+{"id":"88aaaa0b-b924-415d-8a6b-98f7ffd06358","name":"游戏结束","fragments":[{"id":"ee5233a2-3215-45d2-94cb-7166db0e989d","name":"main","blocks":[{"type":"returnToEntry","props":{"disabled":false}},{"type":"narration","props":{"disabled":false,"keepDialogue":true,"voiceHash":""}}]}]}
